@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nico_\\Documents\\GamepadMobile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\devicespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\devicespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\devicespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\devicespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|c:\\users\\nico_\\documents\\gamepadmobile\\gamepadmobile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5525FABB-EE82-4445-A81B-D06D86594DF9}|GamepadMobile\\GamepadMobile.csproj|solutionrelative:gamepadmobile\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f96a0d64-71fd-316f-b663-924c78154f2a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "GamepadMobile\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\MainPage.xaml.cs",
+              "RelativeToolTip": "GamepadMobile\\MainPage.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAtwGYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T21:37:15.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\EditPage.xaml.cs",
+              "RelativeDocumentMoniker": "GamepadMobile\\EditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\EditPage.xaml.cs",
+              "RelativeToolTip": "GamepadMobile\\EditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:51:33.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DevicesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\DevicesPage.xaml.cs",
+              "RelativeDocumentMoniker": "GamepadMobile\\DevicesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\DevicesPage.xaml.cs",
+              "RelativeToolTip": "GamepadMobile\\DevicesPage.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T22:24:37.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DevicesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\DevicesPage.xaml",
+              "RelativeDocumentMoniker": "GamepadMobile\\DevicesPage.xaml",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\DevicesPage.xaml",
+              "RelativeToolTip": "GamepadMobile\\DevicesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-19T22:24:16.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "GamepadMobile\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "GamepadMobile\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:08:19.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\AppShell.xaml",
+              "RelativeDocumentMoniker": "GamepadMobile\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\AppShell.xaml",
+              "RelativeToolTip": "GamepadMobile\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T01:45:48.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\App.xaml.cs",
+              "RelativeDocumentMoniker": "GamepadMobile\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\App.xaml.cs",
+              "RelativeToolTip": "GamepadMobile\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T03:48:14.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\MainPage.xaml",
+              "RelativeDocumentMoniker": "GamepadMobile\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\MainPage.xaml",
+              "RelativeToolTip": "GamepadMobile\\MainPage.xaml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAD4v2MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T03:21:40.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\EditPage.xaml",
+              "RelativeDocumentMoniker": "GamepadMobile\\EditPage.xaml",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\EditPage.xaml",
+              "RelativeToolTip": "GamepadMobile\\EditPage.xaml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T00:50:44.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "GamepadMobile\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\nico_\\Documents\\GamepadMobile\\GamepadMobile\\MauiProgram.cs",
+              "RelativeToolTip": "GamepadMobile\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T22:03:07.769Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

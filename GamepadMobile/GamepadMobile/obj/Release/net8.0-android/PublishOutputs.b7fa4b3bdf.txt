@@ -1,0 +1,3 @@
+C:\Users\nico_\Documents\GamepadMobile\GamepadMobile\bin\Release\net8.0-android\publish\com.companyname.gamepadmobile-Signed.apk
+C:\Users\nico_\Documents\GamepadMobile\GamepadMobile\bin\Release\net8.0-android\publish\com.companyname.gamepadmobile.apk
+C:\Users\nico_\Documents\GamepadMobile\GamepadMobile\bin\Release\net8.0-android\publish\_Microsoft.Android.Resource.Designer.dll

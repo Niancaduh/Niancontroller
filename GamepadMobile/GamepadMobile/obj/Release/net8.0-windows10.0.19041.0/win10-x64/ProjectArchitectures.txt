@@ -1,0 +1,1 @@
+C:\Users\nico_\Documents\GamepadMobile\GamepadMobile\GamepadMobile.csproj;x64

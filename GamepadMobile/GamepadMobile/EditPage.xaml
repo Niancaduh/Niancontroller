@@ -1,0 +1,94 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GamepadMobile.EditPage"
+             Title="Editor de Layout"
+             BackgroundColor="#121318">
+
+    <AbsoluteLayout x:Name="EditorCanvas" BackgroundColor="#121318">
+
+        <!-- Stick izquierdo -->
+        <Frame x:Name="LeftStickFrame"
+               AbsoluteLayout.LayoutBounds="50,600,150,150"
+               AbsoluteLayout.LayoutFlags="None"
+               BackgroundColor="#8f9095"
+               CornerRadius="75"/>
+
+        <!-- Stick derecho -->
+        <Frame x:Name="RightStickFrame"
+               AbsoluteLayout.LayoutBounds="900,600,150,150"
+               AbsoluteLayout.LayoutFlags="None"
+               BackgroundColor="#8f9095"
+               CornerRadius="75"/>
+
+        <!-- Botones ABXY envueltos en Frames -->
+        <Frame x:Name="ButtonAFrame"
+               Padding="0"
+               BackgroundColor="Transparent"
+               AbsoluteLayout.LayoutBounds="800,500,80,80"
+               AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonA" Text="A" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <Frame x:Name="ButtonBFrame"
+               Padding="0"
+               BackgroundColor="Transparent"
+               AbsoluteLayout.LayoutBounds="900,400,80,80"
+               AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonB" Text="B" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <Frame x:Name="ButtonXFrame"
+               Padding="0"
+               BackgroundColor="Transparent"
+               AbsoluteLayout.LayoutBounds="700,400,80,80"
+               AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonX" Text="X" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <Frame x:Name="ButtonYFrame"
+               Padding="0"
+               BackgroundColor="Transparent"
+               AbsoluteLayout.LayoutBounds="800,300,80,80"
+               AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonY" Text="Y" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <!-- Ejemplo con cruceta -->
+        <Frame x:Name="ButtonUpFrame"
+               Padding="0"
+               BackgroundColor="Transparent"
+               AbsoluteLayout.LayoutBounds="200,300,60,60"
+               AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonUp" Text="▲" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <Frame x:Name="ButtonDownFrame"
+               Padding="0"
+               BackgroundColor="Transparent"
+               AbsoluteLayout.LayoutBounds="200,500,60,60"
+               AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonDown" Text="▼" Style="{StaticResource GamepadButton}" />
+        </Frame>
+        <!-- Cruceta LEFT -->
+        <Frame x:Name="ButtonLeftFrame"
+       Padding="0"
+       BackgroundColor="Transparent"
+       AbsoluteLayout.LayoutBounds="100,400,60,60"
+       AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonLeft" Text="◀" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <!-- Cruceta RIGHT -->
+        <Frame x:Name="ButtonRightFrame"
+       Padding="0"
+       BackgroundColor="Transparent"
+       AbsoluteLayout.LayoutBounds="300,400,60,60"
+       AbsoluteLayout.LayoutFlags="None">
+            <Button x:Name="ButtonRight" Text="▶" Style="{StaticResource GamepadButton}" />
+        </Frame>
+
+        <!-- Botón Guardar -->
+        <Button Text="Guardar cambios" Clicked="OnSaveClicked"/>
+    </AbsoluteLayout>
+</ContentPage>
+

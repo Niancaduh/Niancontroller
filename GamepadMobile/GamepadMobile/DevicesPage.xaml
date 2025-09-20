@@ -1,0 +1,52 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GamepadMobile.DevicesPage"
+             Title="Dispositivos"
+             BackgroundColor="#121318">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <!-- Entrada manual de IP -->
+        <Entry x:Name="ManualIpEntry"
+               Placeholder="Introducir IP manualmente (ej: 192.168.0.4)"
+               Keyboard="Url"
+               TextColor="White"
+               PlaceholderColor="#8f9095"
+               BackgroundColor="#1e1f24"/>
+
+        <Button Text="Conectar con IP manual"
+                Clicked="OnManualConnectClicked"
+                BackgroundColor="#8f9095"
+                TextColor="White"/>
+
+        <!-- Escaneo automático -->
+        <Button Text="Buscar dispositivos en la red"
+                Clicked="OnScanClicked"
+                BackgroundColor="#8f9095"
+                TextColor="White"/>
+
+        <!-- 👇 Botón para ir a MainPage -->
+        <Button Text="Abrir Control"
+                Clicked="OnOpenControlClicked"
+                BackgroundColor="LightGreen"
+                TextColor="White"/>
+
+        <CollectionView x:Name="DevicesList"
+                        SelectionMode="Single"
+                        SelectionChanged="OnDeviceSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BorderColor="#8f9095"
+                           CornerRadius="10"
+                           Padding="10"
+                           Margin="5"
+                           BackgroundColor="#1e1f24">
+                        <Label Text="{Binding}"
+                               TextColor="White"/>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

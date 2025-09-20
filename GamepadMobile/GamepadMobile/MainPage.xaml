@@ -1,0 +1,99 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GamepadMobile.MainPage"
+             BackgroundColor="#121318"
+             NavigationPage.HasNavigationBar="False"
+             Shell.NavBarIsVisible="False"
+             Shell.TabBarIsVisible="False">
+
+    <AbsoluteLayout BackgroundColor="#121318">
+
+        <Button x:Name="LB" Text="LB" Style="{StaticResource GamepadButton}"
+                AbsoluteLayout.LayoutBounds="0.1,0.05,80,60"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+        <Button x:Name="LT" Text="LT" Style="{StaticResource GamepadButton}"
+                AbsoluteLayout.LayoutBounds="0.3,0.05,80,60"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+        <Button x:Name="RT" Text="RT" Style="{StaticResource GamepadButton}"
+                AbsoluteLayout.LayoutBounds="0.7,0.05,80,60"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+        <Button x:Name="RB" Text="RB" Style="{StaticResource GamepadButton}"
+                AbsoluteLayout.LayoutBounds="0.9,0.05,80,60"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+
+        <!-- Stick izquierdo -->
+        <GraphicsView x:Name="LeftStick"
+                      HeightRequest="150" WidthRequest="150"
+                      BackgroundColor="#121318"
+                      AbsoluteLayout.LayoutBounds="0.05,0.40,-1,-1"
+                      AbsoluteLayout.LayoutFlags="PositionProportional"
+                      StartInteraction="OnLeftStickStart"
+                      DragInteraction="OnLeftStickDrag"
+                      EndInteraction="OnLeftStickEnd"/>
+
+        <!-- D-Pad -->
+        <Grid AbsoluteLayout.LayoutBounds="0.25,0.93,-1,-1"
+              AbsoluteLayout.LayoutFlags="PositionProportional"
+              RowDefinitions="Auto,Auto,Auto" ColumnDefinitions="Auto,Auto,Auto">
+            <Button Text="▲" Style="{StaticResource DPadButton}" Grid.Row="0" Grid.Column="1"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button Text="◀" Style="{StaticResource DPadButton}" Grid.Row="1" Grid.Column="0"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button Text="▶" Style="{StaticResource DPadButton}" Grid.Row="1" Grid.Column="2"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button Text="▼" Style="{StaticResource DPadButton}" Grid.Row="2" Grid.Column="1"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+        </Grid>
+
+        <!-- Stick derecho -->
+        <GraphicsView x:Name="RightStick"
+                      HeightRequest="150" WidthRequest="150"
+                      BackgroundColor="#121318"
+                      AbsoluteLayout.LayoutBounds="0.70,0.93,-1,-1"
+                      AbsoluteLayout.LayoutFlags="PositionProportional"
+                      StartInteraction="OnRightStickStart"
+                      DragInteraction="OnRightStickDrag"
+                      EndInteraction="OnRightStickEnd"/>
+
+        <!-- Botones XYAB -->
+        <Grid AbsoluteLayout.LayoutBounds="0.96,0.46,180,180"
+              AbsoluteLayout.LayoutFlags="PositionProportional"
+              RowDefinitions="Auto,Auto,Auto" ColumnDefinitions="Auto,Auto,Auto">
+            <Button Text="Y" Style="{StaticResource GamepadButton}" Grid.Row="0" Grid.Column="1"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button Text="X" Style="{StaticResource GamepadButton}" Grid.Row="1" Grid.Column="0"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button Text="B" Style="{StaticResource GamepadButton}" Grid.Row="1" Grid.Column="2"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button Text="A" Style="{StaticResource GamepadButton}" Grid.Row="2" Grid.Column="1"
+                    Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+        </Grid>
+
+        <!-- Centro (Back, Start, LS, RS) -->
+        <Grid AbsoluteLayout.LayoutBounds="0.5,0.25,-1,-1"
+      AbsoluteLayout.LayoutFlags="PositionProportional"
+      RowDefinitions="Auto,Auto"
+      ColumnDefinitions="Auto,Auto"
+      RowSpacing="20">
+            <!-- aquí defines el espacio -->
+            <Button x:Name="ButtonBack" Text="Back" Style="{StaticResource GamepadButton}"
+            Grid.Row="0" Grid.Column="0"
+            Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button x:Name="ButtonStart" Text="Start" Style="{StaticResource GamepadButton}"
+            Grid.Row="0" Grid.Column="1"
+            Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+
+            <Button x:Name="LS" Text="LS" Style="{StaticResource GamepadButton}"
+            Grid.Row="1" Grid.Column="0"
+            Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+            <Button x:Name="RS" Text="RS" Style="{StaticResource GamepadButton}"
+            Grid.Row="1" Grid.Column="1"
+            Pressed="OnButtonPressed" Released="OnButtonReleased"/>
+        </Grid>
+
+    </AbsoluteLayout>
+</ContentPage>
